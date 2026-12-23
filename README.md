@@ -77,5 +77,6 @@ En Linux, la mejor opción es crear un servicio a nivel de usuario. Seguiremos l
 rss-backend/
 ├── backend.py
 ├── backend.vbs
+├── README.md
 └── requirements.txt
 ```
