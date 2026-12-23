@@ -50,7 +50,7 @@ En Linux, la mejor opción es crear un servicio a nivel de usuario. Seguiremos l
 
     La salida será similar a lo que vemos a continuación. Es importante comprobar que el servicio este en **`Active: active (running)`**.
 
-    ```shell
+    ```console
     systemctl --user status rss-backend.service
     ● rss-backend.service - RSS Backend for personal startpage
         Loaded: loaded (/home/fpinedas/.config/systemd/user/rss-backend.service; enabled; preset: enabled)
@@ -78,5 +78,6 @@ rss-backend/
 ├── backend.py
 ├── backend.vbs
 ├── README.md
-└── requirements.txt
+├── requirements.txt
+└── rss-backend.service
 ```
