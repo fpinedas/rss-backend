@@ -71,6 +71,19 @@ En Linux, la mejor opción es crear un servicio a nivel de usuario. Seguiremos l
     journalctl --user -u rss-backend.service -f
     ```
 
+## Instalación (`deploy`) en nube (`Render`)
+
+Además de en local (ya sea Windows o Linux), este `backend` puede ser ejecutado en la nube, mediante el proveedor `Render`.
+
+Una vez que se haya hecho `commit` en git, se realizará un despliegue automático de este proyecto en la nube. No obstante, si este despliegue automático falla (de lo cuál nos enteraremos vía correo electrónico), deberemos seguir los siguientes pasos:
+
+1. Acceder a nuestro `dashboard` de `Render` en la dirección web `https://dashboard.render.com/`, mediante correo electrónico y contraseña.
+2. En la opción `Projects` (indicada por la flecha roja), seleccionamos el proyecto `rss-backend` (mostrado dentro del cuadro rojo).
+![Dashboard de Render](./img/Render_dashboard.png)
+3. Una vez dentro de la pantalla del proyecto seleccionado, en la parte derecha desplegamos la opción `Manual Deploy` y seleccionamos la opción `Deploy Latest Commit`.
+![Proyecto `rss-backend`](./img/rss-backend_project.png)
+4. Por último, para comprobar el resultado del despliegue, dentro de la pantalla del proyecto podremos ver los log's en la parte inferior, bajo el título `DEPLOY`. Podremos hacer "click" en los número de despliegue para ver los detalles.
+
 ## Estructura del proyecto
 
 ```bash
