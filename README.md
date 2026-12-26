@@ -12,7 +12,7 @@ Esto hará que el programa se ejecute al conectarse el usuario asociado a `%USER
 
 En Linux, la mejor opción es crear un servicio a nivel de usuario. Seguiremos los siguientes pasos:
 
-1. Creamos el fichero `~/.config/systemd/user/rss-backend`.service con el siguiente contenido, **modificando `%RUTA_A_RSS_BACKEND%` por la ruta correcta**.
+1. Creamos el fichero `~/.config/systemd/user/rss-backend.service` con el siguiente contenido, **modificando `%RUTA_A_RSS_BACKEND%` por la ruta correcta**.
 
     ```toml
     [Unit]
